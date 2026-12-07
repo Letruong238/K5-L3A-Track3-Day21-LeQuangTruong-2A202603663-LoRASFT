@@ -4,7 +4,7 @@ Tên nhóm: Cá nhân (Lê Quang Trường) · Lớp: L3A · Repo: K5-L3A-Track3
 
 | STT | Họ và tên                     | MSSV        | Vai trò                   | Đã nộp link LMS |
 | --- | ----------------------------- | ----------- | ------------------------- | --------------- |
-| 1   | Lê Quang Trường (trưởng nhóm) | 2A202603663 | Làm toàn bộ bài (CP1–CP4) | chưa            |
+| 1   | Lê Quang Trường (trưởng nhóm) | 2A202603663 | Làm toàn bộ bài (CP1–CP4) | Đã nộp          |
 
 # Cá nhân
 
